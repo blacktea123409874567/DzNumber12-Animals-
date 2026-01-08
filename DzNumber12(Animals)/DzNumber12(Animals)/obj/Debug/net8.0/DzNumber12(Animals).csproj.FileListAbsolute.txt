@@ -1,0 +1,14 @@
+E:\vs_project\DzNumber12(Animals)\DzNumber12(Animals)\obj\Debug\net8.0\DzNumber12(Animals).GeneratedMSBuildEditorConfig.editorconfig
+E:\vs_project\DzNumber12(Animals)\DzNumber12(Animals)\obj\Debug\net8.0\DzNumber12(Animals).AssemblyInfoInputs.cache
+E:\vs_project\DzNumber12(Animals)\DzNumber12(Animals)\obj\Debug\net8.0\DzNumber12(Animals).AssemblyInfo.cs
+E:\vs_project\DzNumber12(Animals)\DzNumber12(Animals)\obj\Debug\net8.0\DzNumber12(Animals).csproj.CoreCompileInputs.cache
+E:\vs_project\DzNumber12(Animals)\DzNumber12(Animals)\bin\Debug\net8.0\DzNumber12(Animals).exe
+E:\vs_project\DzNumber12(Animals)\DzNumber12(Animals)\bin\Debug\net8.0\DzNumber12(Animals).deps.json
+E:\vs_project\DzNumber12(Animals)\DzNumber12(Animals)\bin\Debug\net8.0\DzNumber12(Animals).runtimeconfig.json
+E:\vs_project\DzNumber12(Animals)\DzNumber12(Animals)\bin\Debug\net8.0\DzNumber12(Animals).dll
+E:\vs_project\DzNumber12(Animals)\DzNumber12(Animals)\bin\Debug\net8.0\DzNumber12(Animals).pdb
+E:\vs_project\DzNumber12(Animals)\DzNumber12(Animals)\obj\Debug\net8.0\DzNumber12(Animals).dll
+E:\vs_project\DzNumber12(Animals)\DzNumber12(Animals)\obj\Debug\net8.0\refint\DzNumber12(Animals).dll
+E:\vs_project\DzNumber12(Animals)\DzNumber12(Animals)\obj\Debug\net8.0\DzNumber12(Animals).pdb
+E:\vs_project\DzNumber12(Animals)\DzNumber12(Animals)\obj\Debug\net8.0\DzNumber12(Animals).genruntimeconfig.cache
+E:\vs_project\DzNumber12(Animals)\DzNumber12(Animals)\obj\Debug\net8.0\ref\DzNumber12(Animals).dll
